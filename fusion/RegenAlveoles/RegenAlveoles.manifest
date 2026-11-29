@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "6f1c2b7e-4d3a-4b8e-9a51-2c7e8d0f4a13",
+  "author": "",
+  "description": {
+    "": "Bouton 'Regenerer les alveoles' pour la boite a toploaders (alveoles a taille variable)."
+  },
+  "version": "1.0.0",
+  "runOnStartup": true,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
